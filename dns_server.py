@@ -4,7 +4,7 @@ server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Server IP address and port number
 HOST = "127.0.0.1"
-PORT = 5000
+PORT = 5034
 
 # Bind socket to address
 server_socket.bind((HOST, PORT))
